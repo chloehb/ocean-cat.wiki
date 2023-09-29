@@ -1,4 +1,4 @@
-## Table of Contents
+### Table of Contents
 > [[0. Getting Started|0. Getting Started]]  
 > [[1. Model and Engine|1. Model and Engine]]  
 > [[2. APIs and Controller|2. APIs and Controller]]  
